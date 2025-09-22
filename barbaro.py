@@ -14,7 +14,7 @@ def Barbaro():
         def TextoEscrito(x):
             for letra in x:
                 print(letra, end='', flush=True)
-                sleep(0.005)
+                sleep(0.04)
         Vida = 40
         TextoEscrito(fr"""
  O barbaro tem vida media e nao possui poderes, porem tem uma bravura incomparavel e compensa com sua forca bruta.

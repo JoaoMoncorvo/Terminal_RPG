@@ -14,7 +14,7 @@ def Cavaleiro():
         def TextoEscrito(x):
             for letra in x:
                 print(letra, end='', flush=True)
-                sleep(0.005)
+                sleep(0.04)
         Vida = 50
         TextoEscrito(fr"""
 O cavaleiro tem uma armadura impenetravel e capacidades curativas, a custo de um pouco de ofensiva.

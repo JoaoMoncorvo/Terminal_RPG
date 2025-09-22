@@ -14,7 +14,7 @@ def Mago():
         def TextoEscrito(x):
             for letra in x:
                 print(letra, end='', flush=True)
-                sleep(0.005)
+                sleep(0.04)
         Vida = 30
         TextoEscrito(fr"""
     O mago, tem poderes unicos, com vida baixa porem ataques especias e dano alto.
